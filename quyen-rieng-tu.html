@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư - ChatShop</title>
+<meta name="description" content="Chính sách quyền riêng tư của dịch vụ ChatShop, gồm cách công cụ sao lưu sử dụng dữ liệu Google.">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+         line-height: 1.65; color: #1b1b1b; background: #fff; }
+  .khung { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { border-bottom: 1px solid #e5e5e5; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  h2 { font-size: 19px; margin: 34px 0 10px; }
+  h3 { font-size: 16px; margin: 20px 0 6px; }
+  .phu { color: #555; margin: 0; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
+  th, td { border: 1px solid #e0e0e0; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f6f6; }
+  .hop { border: 1px solid #e5e5e5; border-radius: 10px; padding: 16px 18px; margin: 16px 0; background: #fafafa; }
+  a { color: #0b5ed7; }
+  footer { border-top: 1px solid #e5e5e5; margin-top: 40px; padding-top: 16px; color: #555; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="khung" style="padding-bottom:18px;">
+    <h1>Chính sách quyền riêng tư của ChatShop</h1>
+    <p class="phu">Bản 1.0 &middot; Hiệu lực từ ngày 11 tháng 12 năm 2026</p>
+  </div>
+</header>
+
+<main class="khung">
+  <p><a href="index.html">Quay lại trang chủ ChatShop</a></p>
+
+  <p>
+    Trang này nói rõ dịch vụ ChatShop thu thập, sử dụng, lưu trữ và chia sẻ dữ liệu như thế nào. Mục 2
+    nói riêng về cách công cụ sao lưu của ChatShop sử dụng dữ liệu Google của người vận hành.
+  </p>
+
+  <h2>1. Ai chịu trách nhiệm</h2>
+  <p>
+    Dịch vụ ChatShop do người vận hành ChatShop tại Biên Hoà, Đồng Nai, Việt Nam cung cấp.
+    Mọi câu hỏi hoặc yêu cầu về dữ liệu xin gửi về <a href="mailto:sales@jlgeargroup.com">sales@jlgeargroup.com</a>.
+    Chúng tôi trả lời trong vòng 2 ngày làm việc.
+  </p>
+
+  <h2>2. Công cụ "ChatShop sao luu" và dữ liệu Google</h2>
+  <div class="hop">
+    <p style="margin-top:0;">
+      <strong>ChatShop sao luu</strong> là công cụ nội bộ, chỉ người vận hành ChatShop dùng trên máy chủ
+      của mình, không mở cho shop và không mở cho khách. Công cụ dùng tài khoản Google của chính người
+      vận hành để cất bản sao lưu ở một nơi ngoài máy chủ.
+    </p>
+    <p style="margin-bottom:0;">
+      Công cụ xin đúng <strong>một quyền</strong> của Google:
+      <code>https://www.googleapis.com/auth/drive.file</code>. Quyền này chỉ cho phép xem, sửa, tạo và
+      xoá <strong>những tệp do chính công cụ tạo ra</strong>. Công cụ không đọc được tệp khác trong
+      Google Drive, không đọc được Gmail, danh bạ, lịch hay ảnh.
+    </p>
+  </div>
+
+  <h3>2.1 Truy cập gì</h3>
+  <ul>
+    <li>Tạo một thư mục riêng trên Google Drive của người vận hành và các thư mục con cho từng bản sao lưu.</li>
+    <li>Tải lên các tệp sao lưu do chính công cụ tạo ra, đọc lại để kiểm tra, và xoá khi hết hạn.</li>
+    <li>Đọc địa chỉ email của tài khoản vừa đăng nhập, chỉ để hiển thị cho người vận hành biết đang nối tài khoản nào.</li>
+  </ul>
+
+  <h3>2.2 Dùng để làm gì</h3>
+  <p>
+    Chỉ để giữ một bản sao lưu dự phòng ngoài máy chủ, dùng khi máy chủ hỏng, cháy, mất trộm hoặc dữ
+    liệu bị xoá nhầm. Không dùng cho mục đích nào khác.
+  </p>
+
+  <h3>2.3 Lưu thế nào</h3>
+  <ul>
+    <li>Mọi tệp <strong>chứa dữ liệu</strong> (cơ sở dữ liệu, tệp đính kèm) đều được <strong>mã hoá trước khi rời khỏi máy chủ</strong>. Chìa khoá giải mã do người vận hành giữ riêng, không nằm trên Google Drive.</li>
+    <li>Đi kèm mỗi bản có một bảng kê và một dấu hoàn tất ở dạng đọc được. Bảng kê chỉ ghi tên bảng, số dòng, phiên bản phần mềm và mã kiểm tra, <strong>không chứa thông tin của khách</strong>, và được ký số để phát hiện nếu bị sửa.</li>
+    <li>Mỗi bản sao lưu giữ <strong>tối đa 7 ngày</strong> rồi tự xoá. Hai ngoại lệ: bản tốt gần nhất được giữ lại khi các lần sao lưu mới bị lỗi, để luôn còn một bản khôi phục được; và khi một nơi lưu tạm thời không dùng được (ổ cứng chưa cắm, quyền Google hết hạn) thì bản nằm ở nơi đó chỉ xoá được khi nơi đó dùng lại được.</li>
+    <li>Thông tin đăng nhập Google được niêm phong bằng khoá mã hoá riêng và lưu trên chính máy chủ, không lưu trong cơ sở dữ liệu và không chia sẻ.</li>
+  </ul>
+
+  <h3>2.4 Chia sẻ cho ai</h3>
+  <p>
+    <strong>Không chia sẻ cho ai.</strong> Dữ liệu lấy từ Google hoặc đưa lên Google không được bán,
+    không dùng để quảng cáo, không dùng để huấn luyện mô hình AI, và không chuyển cho bên thứ ba nào.
+    Phần nằm trên Google chỉ nằm trong tài khoản Google của chính người vận hành. Bản sao lưu còn một
+    bản nữa trên ổ cứng gắn ngoài do người vận hành giữ, không nằm trên Google.
+  </p>
+
+  <h3>2.5 Gỡ quyền</h3>
+  <p>
+    Người vận hành có thể gỡ quyền bất cứ lúc nào tại
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Gỡ xong thì
+    công cụ không còn tải lên hay xoá được gì trên Google Drive nữa; các bản sao lưu đã có vẫn nằm
+    trong Drive cho tới khi người vận hành tự xoá.
+  </p>
+
+  <h2>3. Dữ liệu của shop và của khách</h2>
+  <p>
+    Mỗi shop dùng ChatShop là <strong>bên kiểm soát</strong> dữ liệu cá nhân của khách của shop đó.
+    ChatShop là <strong>bên xử lý</strong>, chỉ xử lý theo chỉ dẫn của shop và theo Luật Bảo vệ dữ liệu
+    cá nhân của Việt Nam.
+  </p>
+  <p>
+    Bên xử lý phụ của ChatShop: <strong>Anthropic</strong> (AI Claude, máy chủ ở Mỹ) và nhà cung cấp
+    máy chủ tại Việt Nam. Messenger, Zalo và các sàn thương mại điện tử là nền tảng kênh do shop tự
+    nối, không phải bên xử lý phụ của ChatShop. ChatShop báo shop trước khi đổi bên xử lý phụ.
+  </p>
+  <table>
+    <tr><th>Loại dữ liệu</th><th>Thời hạn lưu</th></tr>
+    <tr><td>Nội dung tin nhắn giữa khách và trợ lý</td><td>7 ngày, sau khi shop đã ghi xong kết quả cuộc trò chuyện thì tự xoá</td></tr>
+    <tr><td>Hồ sơ khách của shop: tên, số điện thoại, địa chỉ, lịch sử mua</td><td>Shop lưu tới khi khách yêu cầu xoá</td></tr>
+    <tr><td>Bản sao lưu dự phòng</td><td>Giữ thêm tối đa 7 ngày rồi tự xoá, trừ bản gần nhất khi sao lưu mới bị lỗi</td></tr>
+    <tr><td>Chứng từ đơn hàng</td><td>Theo quy định kế toán và thuế</td></tr>
+  </table>
+  <p>
+    Mỗi shop có trang chính sách quyền riêng tư riêng gửi cho khách của mình, ghi tên shop, người chịu
+    trách nhiệm, địa chỉ và nơi nhận yêu cầu. Khách của một shop xin xem, sửa hoặc xoá thông tin thì
+    liên hệ thẳng shop đó.
+  </p>
+
+  <h2>4. Trợ lý AI</h2>
+  <p>
+    Trợ lý của ChatShop dùng mô hình AI của Anthropic, máy chủ đặt tại Mỹ, và Anthropic không dùng dữ
+    liệu này để huấn luyện mô hình. Trước khi gửi cho AI, hệ thống <strong>che tên, số điện thoại,
+    email và địa chỉ</strong> của khách bằng ký hiệu; câu trả lời có ký hiệu thì máy chủ ChatShop thay
+    lại bằng giá trị thật trước khi gửi cho khách.
+  </p>
+  <p>
+    Bộ che nhận ra số điện thoại, email và những thông tin đã có trong hồ sơ khách. <strong>Địa chỉ
+    khách tự viết trong câu, không kèm từ chỉ dẫn, có thể lọt qua bộ che.</strong> Chúng tôi vẫn đang
+    mở rộng bộ che này.
+  </p>
+  <p>
+    Bản sao lưu nói ở mục 2 <strong>không gửi cho AI</strong> và không liên quan tới Anthropic.
+  </p>
+
+  <h2>5. Bảo mật</h2>
+  <ul>
+    <li>Dữ liệu tách riêng theo từng shop.</li>
+    <li>Thông tin đăng nhập kênh của shop được mã hoá khi lưu.</li>
+    <li>Phiên đăng nhập chỉ lưu dạng băm một chiều, không lưu mã gốc.</li>
+    <li>Nội dung trò chuyện lưu trong cơ sở dữ liệu có phân quyền theo từng shop và tự xoá sau 7 ngày. Nội dung này không được mã hoá riêng từng dòng khi nằm trong cơ sở dữ liệu; bản sao lưu mang ra khỏi máy chủ thì được mã hoá.</li>
+    <li>Phân quyền theo vai trò và ghi nhật ký thao tác.</li>
+    <li>Bản sao lưu được mã hoá và ký trước khi rời khỏi máy chủ, có kiểm tra khôi phục tự động.</li>
+    <li>Nếu xảy ra sự cố lộ dữ liệu, ChatShop báo shop ngay khi phát hiện và hỗ trợ shop báo cơ quan có thẩm quyền trong 72 giờ.</li>
+  </ul>
+
+  <h2>6. Thay đổi chính sách</h2>
+  <p>
+    Khi chính sách này thay đổi, chúng tôi tăng số bản và ghi lại ngày hiệu lực ở đầu trang. Bản hiện
+    tại là bản 1.0, hiệu lực từ ngày 11 tháng 12 năm 2026.
+  </p>
+  <div class="hop">
+    <p style="margin:0;">
+      <strong>Văn bản này là chính sách của dịch vụ ChatShop</strong>, khác với Chính sách quyền riêng
+      tư mà <strong>mỗi shop</strong> gửi cho khách của shop đó. Khách của một shop muốn xem, sửa hoặc
+      xoá thông tin của mình thì liên hệ thẳng shop đó, theo chính sách riêng của shop.
+    </p>
+  </div>
+</main>
+
+<footer class="khung" style="padding-top:16px;">
+  ChatShop &middot; <a href="index.html">Trang chủ</a> &middot; <a href="dieu-khoan.html">Điều khoản sử dụng</a>
+</footer>
+</body>
+</html>
